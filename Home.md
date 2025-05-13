@@ -1,1 +1,1 @@
-Welcome to the devcamp_full_stack wiki!
+Ongi etorri al Wiki de Beñat!
